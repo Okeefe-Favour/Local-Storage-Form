@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="signup-page">
+      <section class="signup-card" aria-labelledby="signup-title">
+        <p class="eyebrow">Simple Account Setup</p>
+        <h1 id="signup-title">Create your account</h1>
+        <p class="subtitle">Fill in your details to continue.</p>
+
+        <form class="signup-form" autocomplete="on" novalidate>
+          <div class="form-group">
+            <div class="wrap">
+              <label for="fullName">Full Name</label>
+              <span class="error" data-error="fullname">error</span>
+            </div>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="e.g. Ayo Johnson"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <div class="wrap">
+              <label for="email">Email Address</label>
+              <span class="error">error</span>
+            </div>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="e.g. ayo@email.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <div class="wrap">
+              <label for="username">Username</label>
+              <span class="error">error</span>
+            </div>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Choose a username"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <div class="wrap">
+                <label for="password">Password</label>
+                <span class="error">error</span>
+              </div>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••••"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <div class="wrap">
+                <label for="confirmPassword">Confirm Password</label>
+                <span class="error">error</span>
+              </div>
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                placeholder="••••••••"
+                required
+              />
+            </div>
+          </div>
+
+          <button type="submit">Sign Up</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

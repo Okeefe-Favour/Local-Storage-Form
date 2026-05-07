@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+    <link rel="stylesheet" href="welcome.css" />
+  </head>
+  <body>
+    <main class="welcome-page">
+      <section class="welcome-card" aria-labelledby="welcome-title">
+        <p class="eyebrow">Account Dashboard</p>
+        <h1 id="welcome-title">
+          Welcome, <span id="displayFullName">User</span> 👋
+        </h1>
+        <p class="subtitle">
+          Your signup details will appear below once linked with JavaScript
+          localStorage.
+        </p>
+
+        <div class="data-grid">
+          <article class="data-item">
+            <h2>Full Name</h2>
+            <p id="displayNameValue">Not set yet</p>
+          </article>
+
+          <article class="data-item">
+            <h2>Email Address</h2>
+            <p id="displayEmail">Not set yet</p>
+          </article>
+
+          <article class="data-item">
+            <h2>Username</h2>
+            <p id="displayUsername">Not set yet</p>
+          </article>
+
+          <article class="data-item">
+            <h2>Password</h2>
+            <p id="displayPassword">••••••••</p>
+          </article>
+        </div>
+
+        <a class="back-link" href="index.html">Back to Sign Up</a>
+      </section>
+    </main>
+
+    <script src="welcome.js"></script>
+  </body>
+</html>
